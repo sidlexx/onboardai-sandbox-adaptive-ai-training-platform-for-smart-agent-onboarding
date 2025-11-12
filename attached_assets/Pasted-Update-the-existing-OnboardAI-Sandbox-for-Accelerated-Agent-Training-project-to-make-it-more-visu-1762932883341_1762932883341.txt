@@ -1,0 +1,43 @@
+Update the existing "OnboardAI: Sandbox for Accelerated Agent Training" project to make it more visually engaging and interactive.
+
+Do NOT remove any functional logic or page structure from the previous version. Only improve the front-end experience and overall UI flow.
+
+New Instructions:
+
+1. Add an interactive **Landing Interface** as the very first page, appearing before the dashboard.
+   - It should greet the user (Agent, Admin, or Coach) based on login credentials.
+   - Include subtle animations such as fade-ins, hover transitions, and a brief onboarding animation sequence (like flowing AI energy or particle motion).
+   - Present three large interactive cards or circular buttons:
+     a. Enter Training Sandbox  
+     b. View Dashboard  
+     c. Explore Analytics or Resources  
+   - Each button should lead to the corresponding side navigation section.
+   - Include a quick “AI Hello” area where the AI greets the user dynamically with text that changes based on time of day or last login.
+
+2. Keep the Dashboard fully intact but make sure the user lands on the new front interface first after login.
+
+3. Add color-coded highlights throughout the interface for visual clarity:
+   - Red for errors, alerts, or critical notifications.
+   - Blue for informational prompts or updates.
+   - Green for success states, achievements, or completed modules.
+   - Apply these accents consistently across cards, buttons, and notification toasts.
+
+4. Introduce gentle background gradient transitions between sections using colors related to the above palette.
+   - Example: gradient animations that smoothly move from blue to light green shades.
+
+5. Add micro animations on page elements:
+   - Button presses ripple outward.
+   - Cards lift slightly on hover.
+   - AI messages fade in and slide up for a lively, futuristic aesthetic.
+
+6. Keep all other pages (Dashboard, Sandbox, Builder, Analytics, Library, Chat, Admin, Settings, Achievements, Help) functional and interactive exactly as before.
+
+7. Maintain responsiveness on all screen sizes. Ensure animations are lightweight and performance-friendly.
+
+8. Update the overall CSS or Tailwind design system with this new color scheme and animation layer.
+
+Deliverables:
+- Updated LandingPage component with interactive animations.
+- Navigation integration linking LandingPage to existing routes.
+- Modified color and animation styling applied globally.
+- No removal of existing back-end or data flow logic.

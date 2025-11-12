@@ -1,0 +1,58 @@
+Build a full-stack web application named "OnboardAI: Sandbox for Accelerated Agent Training".
+
+Purpose:
+Create an adaptive AI-powered onboarding platform that simulates interactive training for agents, personalizes their learning path, and tracks progress analytics.
+
+Tech Stack:
+- Frontend: React or Next.js
+- Backend: FastAPI (Python) or Node.js (Express)
+- Database: PostgreSQL for structured data, Redis for caching
+- AI Layer: Integrate LLM API for adaptive content, reinforcement logic for feedback
+- Authentication: OAuth 2.0 with JWT
+- Deployment: Docker-based, deployable on cloud
+
+User Roles:
+1. Admin – create training modules, manage users, and track analytics
+2. Agent – complete interactive training sessions and view progress
+3. Coach – monitor agents and provide feedback
+
+App Structure:
+Total Pages = 10
+
+1. Dashboard – show user progress analytics, time-to-productivity, and key performance charts.
+2. Training Sandbox – interactive simulation area where AI generates scenario-based tasks.
+3. Scenario Builder – drag-and-drop UI for admins to create or modify training simulations.
+4. Progress Analytics – visualize retention rate, speed, and performance trends.
+5. Resource Library – searchable repository with AI-suggested learning materials.
+6. Chat & Feedback – real-time AI assistant chat and peer feedback interface.
+7. Admin Console – manage users, roles, AI models, and data monitoring.
+8. Settings – personal preferences and system configurations.
+9. Achievements – badges, leaderboards, and reward tracking.
+10. Help Center – AI-driven support with context-sensitive help suggestions.
+
+Layout Requirements:
+- Top Navigation Bar: Logo, search bar, notification bell, profile menu
+- Side Navigation: Dashboard, Sandbox, Analytics, Builder, Library, Chat, Admin, Settings
+- Responsive design with mobile optimization
+- Dark and light mode toggle
+
+Core Functionalities:
+- AI dynamically generates learning modules per user profile
+- Reinforcement feedback adjusts scenario difficulty
+- Real-time chat using AI guidance
+- Performance metrics displayed via interactive charts
+- Export analytics to CSV or PDF
+- Multi-language support
+
+Data Flow:
+- Capture and store user actions, completions, time spent
+- Train AI model incrementally on anonymized performance data
+- Generate adaptive feedback and next-step suggestions
+
+Deliverables:
+- React/Next frontend files
+- FastAPI or Node backend APIs
+- Database schema (PostgreSQL)
+- AI service integration scripts
+- Dockerfile and deployment instructions
+- README setup guide
